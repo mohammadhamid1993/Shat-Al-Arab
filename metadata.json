@@ -1,0 +1,8 @@
+{
+  "name": "مطعم شط العرب - المنيو الإلكتروني",
+  "description": "المنيو الإلكتروني الرسمي لمطعم شط العرب للأسماك البحرية والنهرية المطبوخة والطازجة غير المطبوخة في البصرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
